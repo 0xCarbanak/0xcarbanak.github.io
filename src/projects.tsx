@@ -3,6 +3,7 @@ import { useState, type Ref } from 'react'
 const categoryLabels = {
   all: 'All',
   'initial-access': 'Initial access',
+  discovery: 'Discovery',
   research: 'Research',
   web: 'Web',
   lab: 'Lab',
@@ -41,6 +42,12 @@ const repositories = [
     category: 'initial-access',
     language: 'Python',
     description: 'A Visual Studio Code initial access tool for red-team engagements.',
+  },
+  {
+    name: 'monocle',
+    category: 'discovery',
+    language: 'Python',
+    description: 'M365 user enumeration with smart infra detection, false-positive mitigation, and FireProx IP rotation.',
   },
 ] as const
 
