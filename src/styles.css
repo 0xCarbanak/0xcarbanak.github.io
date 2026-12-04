@@ -609,6 +609,7 @@ h1:focus { outline: none; }
 .repository-list [data-category='web'] { --category-tint: #132424; }
 .repository-list [data-category='lab'] { --category-tint: #22271a; }
 .repository-list [data-category='initial-access'] { --category-tint: #23231b; }
+.repository-list [data-category='discovery'] { --category-tint: #1a1e24; }
 
 .repository-icon {
   display: grid;
